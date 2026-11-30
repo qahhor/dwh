@@ -190,13 +190,13 @@
         <dependency>
             <groupId>org.dhatim</groupId>
             <artifactId>fastexcel-reader</artifactId>
-            <version>0.20.2</version>
+            <version>0.20.3</version>
         </dependency>
         <!-- Запись xlsx: шаблоны анкет для поставщиков (upl) и синтетические файлы тестов; Apache POI не нужен. -->
         <dependency>
             <groupId>org.dhatim</groupId>
             <artifactId>fastexcel</artifactId>
-            <version>0.20.2</version>
+            <version>0.20.3</version>
         </dependency>
         <!-- Встроенный PostgreSQL для интеграционных тестов модулей DW:
              Docker в среде разработки недоступен, Testcontainers каркаса локально не поднимаются. -->
